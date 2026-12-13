@@ -1,0 +1,114 @@
+I. URL Manipulation Projects (1–20)
+URL Shortener – Convert long URLs into short links.
+URL Parser Visualizer – Break URLs into protocol, hostname, pathname, query, and hash.
+URLify Algorithm Lab – Replace spaces in strings with %20.
+Query Parameter Explorer – Extract and display URL parameters.
+URL Encoder / Decoder – Encode and decode special characters.
+URL Validator – Check whether URLs are correctly formatted.
+Redirect Manager – Create a JavaScript URL redirection system.
+Dynamic URL Builder – Construct URLs using user inputs.
+UTM Campaign Generator – Generate marketing tracking URLs.
+QR Code URL Generator – Generate QR codes from URLs.
+URL History Dashboard – Track URLs entered into a browser-based application.
+URL Comparison Tool – Compare two URLs and highlight differences.
+Slug Generator – Convert titles into SEO-friendly URL slugs.
+URL Routing Simulator – Create a basic client-side routing system.
+URL Search Engine – Search through a collection of stored URLs.
+URL Metadata Extractor – Display page titles and descriptions from accessible URLs.
+Deep Link Generator – Generate links to specific application screens.
+URL Bookmark Manager – Save, categorize, and search bookmarks.
+URL Regex Tester – Test regular expressions against URL strings.
+REST API Endpoint Explorer – Display endpoints, methods, and response data.
+II. Image Gallery Projects (21–40)
+26 Best Photography WordPress Themes (2026) - Colorlib
+Through the Lens: A Personal Photography Portfolio
+Medium
+20
+Dynamic Image Gallery – Display images from an array of image URLs.
+Unsplash Image Explorer – Search and display images using the Unsplash API.
+NASA Image Library – Display NASA space photographs.
+Image Carousel – Create an animated image slider.
+Masonry Image Gallery – Build a Pinterest-style gallery.
+Lazy Loading Gallery – Load images as users scroll.
+Infinite Image Scroll – Continuously load additional images.
+Image Lightbox Viewer – Open images in a full-screen viewer.
+Image Search Engine – Search images by category and keywords.
+Image Filter Laboratory – Apply grayscale, sepia, blur, and brightness.
+Image Comparison Slider – Compare two images using a draggable divider.
+Image Upload Previewer – Preview uploaded images before submission.
+Image Compression Tool – Reduce image file sizes.
+Image Cropper – Crop images using mouse controls.
+Image Color Palette Extractor – Extract dominant colors.
+Image Watermark Generator – Add custom text or logos to images.
+Image Metadata Explorer – Display image dimensions, format, and file size.
+Animated GIF Gallery – Display and filter animated GIFs.
+Image Favorites Dashboard – Save favorite image URLs.
+3D Image Gallery – Display floating images in a Three.js environment.
+III. Image API & Fetch Projects (41–55)
+Monkey Head Nebula: Size, Location, Distance, Magnitude, Stars, Facts
+A lake surrounded by mountains and trees photo – Free Grey Image on Unsplash
+mauritius images
+10
+NASA APOD Explorer – Fetch Astronomy Picture of the Day.
+Mars Rover Image Explorer – Fetch Mars photographs from NASA's API.
+Space Telescope Gallery – Display astronomy images from available public sources.
+Unsplash API Search Engine – Search photographs by keyword.
+Pexels Image Explorer – Search stock photography.
+Giphy GIF Search Engine – Fetch GIFs using the Giphy API.
+Dog Image API Gallery – Display randomly selected dog photographs.
+Cat Image API Explorer – Fetch random cat images.
+Random Background Generator – Fetch images for website backgrounds.
+Country Flag API Explorer – Display flags using image URLs.
+Movie Poster Database – Fetch movie posters using a movie API.
+Book Cover Explorer – Display book covers using Open Library.
+Pokemon Image Explorer – Fetch Pokémon sprites using PokeAPI.
+Avatar Generator – Generate avatars using a public avatar service.
+Image API Comparison Dashboard – Compare multiple image API responses.
+IV. Advanced URL & Image Algorithms (56–70)
+Image URL Validator – Test whether an image URL returns an accessible image.
+Broken Image Detector – Identify images that fail to load.
+Duplicate Image URL Detector – Find duplicate URLs in an array.
+Image URL Sorting Algorithm – Sort image records by filename, date, or category.
+Image Pagination Algorithm – Display images in pages of 10, 20, or 50.
+Image Cache Simulator – Demonstrate browser-style image caching concepts.
+URL Tree Visualizer – Display nested website paths as a tree.
+Image Preloading Simulator – Load images before displaying a gallery.
+Image Priority Loader – Prioritize important images.
+Image Search Ranking Algorithm – Rank image records by matching keywords.
+URL Deduplication Lab – Remove duplicate URLs from large arrays.
+Image Grid Layout Algorithm – Calculate responsive image placement.
+Image Filename Parser – Extract extensions, names, and identifiers.
+URL Pattern Matching Lab – Match URLs using regular expressions.
+Concurrent Image Fetch Simulator – Demonstrate parallel image loading.
+V. Node.js URL & Image Backend Projects (71–85)
+Image Upload REST API – Upload images using Express and Multer.
+Image Storage Server – Store uploaded images on a server.
+URL Shortener Backend – Build a MongoDB-powered short URL service.
+Image Metadata API – Return image dimensions and metadata.
+Image Search REST API – Search stored image records.
+URL Bookmark Backend – CRUD API for saved bookmarks.
+Image Gallery Backend – Create, update, and delete image collections.
+Image Processing Server – Resize and convert images using Sharp.
+URL Analytics Backend – Track link clicks and usage statistics.
+Image CDN Simulator – Demonstrate image delivery and caching.
+Image Authentication Server – Protect private image uploads.
+Cloud Image Storage Integration – Connect an application to Cloudinary.
+Image Pagination API – Return paginated image records.
+URL Redirect API – Create dynamic redirect endpoints.
+Image Download Manager – Manage image downloads with Node.js streams.
+VI. Advanced JavaScript Visualizers (86–100)
+URL Parsing Algorithm Visualizer – Animate how JavaScript parses a URL.
+Fetch API Request Visualizer – Display request and response stages.
+Promise Image Loader – Load multiple images using promises.
+Async/Await Image Gallery – Display images fetched asynchronously.
+Promise.all Image Laboratory – Fetch multiple image resources concurrently.
+Promise.race Image Loader – Display whichever resource finishes first.
+AbortController Visualizer – Cancel ongoing image requests.
+IntersectionObserver Gallery – Animate images as they enter the viewport.
+MutationObserver Image Monitor – Detect dynamically added images.
+Web Worker Image Processor – Process images in a background worker.
+Canvas Image Manipulation Lab – Edit pixels using the Canvas API.
+Base64 Image Converter – Convert images into Base64 data URLs.
+Blob URL Explorer – Create and revoke temporary object URLs.
+Image Fetch Error Laboratory – Demonstrate network errors and fallback images.
+Ultimate Image & URL Command Center – Combine URL parsing, image fetching, search, filtering, pagination, and image processing.
