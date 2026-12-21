@@ -1,0 +1,7 @@
+function transpose(matrix) {
+  return matrix[0].map((_,col) =>
+    matrix.map(row => row[col])
+  );
+}
+
+console.log(transpose([[1,2,3],[4,5,6]]));
